@@ -214,3 +214,18 @@ Initiative: Safeway Guardian / AETHERMIND
 
 Contributions, critiques, and institutional dialogue are welcome.
 
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. Comprehensive Deep Dive: The Meta-Viral Ecosystem Framework`
+2. `EXECUTIVE SUMMARY`
+3. `WHITEPAPER`
+4. `POLICY BRIEF`
+5. `Policy Brief for Multilateral Institutions`
+6. `UNITED NATIONS (UN)  Concept Note /`
+   - `Terms of Reference`
+7. `United Nations (UN) Policy Brief`
+8. `World Bank Group Policy Brief`
+9. `World Health Organization (WHO) Policy Brief`
